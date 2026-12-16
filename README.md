@@ -22,7 +22,11 @@
 </a><br><br>
 </p>
 
+<p>
 <picture>
   <source media="(max-width: 700px)" srcset="./tech-stack-mobile.webp">
   <img src="./tech-stack.webp" width="100%" alt="Tech stack — languages, frontend, backend, desktop, mobile, databases, infrastructure, graphics, development tools, design, AI and integrations">
-</picture>
+</picture><br><br>
+</p>
+
+<img src="./footer.webp" width="100%" alt="Let's build something — © 2026 duesti">
