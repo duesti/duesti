@@ -1,5 +1,5 @@
 <p>
-<img src="./banner.webp" width="100%" alt="duesti — Software developer"><br><br>
+<img src="./banner.webp" width="100%" alt="duesti — Software developer, 4+ years of experience"><br><br>
 </p>
 
 <p>
