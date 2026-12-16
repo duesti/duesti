@@ -5,6 +5,13 @@
   <img src="./private-activity.png" width="100%" alt="Private activity, Nov 17 – Dec 16, 2026. 1,023 non-merge commits on default branches, 29 active days. Snapshot in Moscow time.">
 </picture>
 
+<a href="https://mpthree.fun/">
+  <picture>
+    <source media="(max-width: 700px)" srcset="./mpthree-mobile.webp">
+    <img src="./mpthree.webp" width="100%" alt="mpthree music player with synced lyrics — 31,759+ registered users, 241,615+ lines of code">
+  </picture>
+</a>
+
 <picture>
   <source media="(max-width: 700px)" srcset="./tech-stack-mobile.webp">
   <img src="./tech-stack.webp" width="100%" alt="Tech stack — languages, frontend, backend, desktop, mobile, databases, infrastructure, graphics, development tools, design, AI and integrations">
