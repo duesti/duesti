@@ -19,10 +19,10 @@
 </p>
 
 <p>
-<a href="https://t.me/EconomicalTrouble"><img align="right" src="./telegram.png" width="114" height="38" alt="Telegram @EconomicalTrouble"></a>
+<a href="https://t.me/EconomicalTrouble"><img align="right" src="./telegram.png" width="154" height="48" alt="Telegram @EconomicalTrouble"></a>
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./mpthree-role-dark.png">
-  <img src="./mpthree-role-light.png" width="146" height="38" alt="Co-Founder &amp; CTO">
+  <img src="./mpthree-role-light.png" width="146" height="48" alt="Co-Founder &amp; CTO">
 </picture><br><br>
 </p>
 
