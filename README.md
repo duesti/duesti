@@ -2,9 +2,8 @@
 
 ### Tech stack
 
-<img src="./stack/rust.png" height="48" alt="Rust">
-<img src="./stack/typescript.png" height="48" alt="TypeScript">
-<img src="./stack/react.png" height="48" alt="React">
-<img src="./stack/tauri.png" height="48" alt="Tauri">
-<img src="./stack/nodedotjs.png" height="48" alt="Node.js">
-<img src="./stack/postgresql.png" height="48" alt="PostgreSQL">
+<picture>
+  <source media="(max-width: 480px)" srcset="./stack/mobile.png">
+  <source media="(min-width: 1100px)" srcset="./stack/wide.png">
+  <img src="./stack/compact.png" width="100%" alt="Rust, TypeScript, React, Tauri, Node.js, PostgreSQL">
+</picture>
