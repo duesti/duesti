@@ -2,8 +2,4 @@
 
 ### Tech stack
 
-<picture>
-  <source media="(max-width: 480px)" srcset="./stack/mobile.png">
-  <source media="(min-width: 1100px)" srcset="./stack/wide.png">
-  <img src="./stack/compact.png" width="100%" alt="Rust, TypeScript, React, Tauri, Node.js, PostgreSQL">
-</picture>
+<img src="./stack/languages.png" width="194" alt="Rust, TypeScript"> <img src="./stack/frontend.png" width="194" alt="React, Tauri"> <img src="./stack/backend.png" width="194" alt="Node.js, PostgreSQL">
